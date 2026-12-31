@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<base target="_top">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ST. JOSEPH THE WORKER WEARVILL NEW YEAR 2027</title>
+<style>
+:root{--pine:#142b55;--red:#9b6b20;--gold:#f2c75c;--cream:#fffaf0;--ink:#202b40;--muted:#68748a;--line:#dce3ef}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 5%,#ffffff 0,#edf3ff 48%,#dce6f7 100%);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{text-align:center;padding:32px 16px 24px;background:linear-gradient(125deg,#101d3c 0%,#173d78 58%,#8c641f 100%);color:#fff;box-shadow:0 10px 28px #3826142b;border-bottom:5px solid #f2c75c;position:relative;overflow:hidden}header:before,header:after{content:'✦  ✧  ✦  ✧  ✦';position:absolute;color:#f6d77d;opacity:.55;letter-spacing:12px;font-size:18px;top:12px}header:before{left:2%}header:after{right:2%}.eyebrow{text-transform:uppercase;letter-spacing:.22em;color:#ffe08a;font-size:11px;font-weight:900}
+h1{font:700 clamp(26px,4vw,44px)/1.1 Georgia,serif;color:#fff8e9;margin:12px auto 7px;text-shadow:0 2px 8px #071d12aa}.sub{color:#f8e8c7;font-size:14px}
+main{width:min(1160px,95vw);margin:0 auto 36px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.9fr);gap:20px;align-items:start}
+.panel{background:#fffdf8;border:1px solid #e8d8b8;border-radius:22px;padding:18px;box-shadow:0 14px 34px #49351b18}
+.panel h2{font:700 22px Georgia,serif;margin:12px 0}.tag{display:inline-block;padding:7px 12px;border-radius:20px;background:#f3e4c5;color:#75451f;font-size:11px;font-weight:900;border:1px solid #e3c77e}
+.camera{position:relative;aspect-ratio:4/3;background:#181818;border-radius:14px;overflow:hidden;display:grid;place-items:center}
+video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:none}#placeholder{color:#fff5df;text-align:center;padding:20px;line-height:1.7}
+#countdown{position:absolute;inset:0;display:none;place-items:center;color:white;font-size:clamp(75px,12vw,130px);font-weight:900;text-shadow:0 4px 20px #000;background:#0002}
+.controls{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}button{border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}.primary{background:linear-gradient(100deg,#2457a6,#142b55);color:white}.secondary{background:#f3e8d2;color:#694b28;border:1px solid #e5d1a8}.red{background:linear-gradient(100deg,#c28a2e,#8c641f);color:white}
+label{display:block;color:var(--muted);font-size:12px;font-weight:700;margin:12px 0 5px}
+input,select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fff;color:var(--ink);font:inherit}
+.status{min-height:24px;margin-top:10px;font-size:13px;font-weight:700;color:var(--pine);overflow-wrap:anywhere}.status.error{color:var(--red)}
+.small{font-size:12px;color:var(--muted);line-height:1.55}.preview-layout{display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:12px;align-items:start}
+.strip-holder{min-height:270px;background:#f7f0e4;border-radius:14px;padding:12px;display:grid;place-items:center}
+canvas{width:100%;height:auto;max-width:340px;display:block;box-shadow:0 8px 22px #0002}#empty{padding:24px;text-align:center}
+.qrbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px;text-align:center;min-height:140px}
+.qrbox img{width:100%;height:auto;display:block}.qrbox .small{font-size:10px}
+.settings{display:none;margin-top:14px;padding:14px;border:1px solid #e6d4ad;border-radius:14px;background:#fffaf0}
+.settings.open{display:block}.setting-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.logo-preview{max-width:120px;max-height:70px;object-fit:contain;display:none;margin-top:8px}
+.filter-note{padding:9px 11px;background:#f4eddf;border-radius:10px;color:#6d5434;font-size:12px;line-height:1.5}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2c75c;outline-offset:2px}
+@media(max-width:600px){header{padding:25px 12px 20px}main{width:94vw;gap:13px}.panel{padding:14px;border-radius:17px}.controls button{flex:1 1 42%;padding:12px 10px}.camera{aspect-ratio:3/4}.strip-holder{padding:8px}}
+@media(max-width:850px){main{grid-template-columns:1fr}.preview-layout{grid-template-columns:minmax(0,1fr) 115px}}
+@media(max-width:480px){.preview-layout{grid-template-columns:1fr}.qrbox{max-width:160px}.setting-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">🎆 ✨ WELCOME 2027 • A NEW YEAR CELEBRATION ✨ 🥂</div>
+  <h1>ST. JOSEPH THE WORKER<br>WEARVILL NEW YEAR 2027</h1>
+  <div class="sub">📸 Capture the moment • Celebrate new beginnings • Share the joy ✨</div>
+</header>
+<main>
+<section class="panel">
+  <span class="tag">🎉 NEW YEAR PHOTOBOOTH 2027</span><h2>Strike a pose! 📸</h2>
+  <div class="camera">
+    <video id="video" autoplay playsinline></video>
+    <div id="placeholder">Connect your external webcam, then select <b>Start Camera</b>.</div>
+    <div id="countdown"></div>
+  </div>
+  <div class="controls">
+    <button class="secondary" id="startCamera">📷 Start Camera</button>
+    <button class="primary" id="takePhotos" disabled>✨ Take 3 Photos</button>
+    <button class="secondary" id="retake" disabled>🔄 Retake</button>
+    <button class="secondary" id="settingsToggle" type="button">⚙️ Settings</button>
+  </div>
+  <div class="settings" id="settings">
+    <h3 style="margin:0 0 8px;font:700 18px Georgia">New Year photobooth settings</h3>
+    <div class="setting-grid">
+      <div><label for="design">Photo strip design</label>
+        <select id="design">
+          <option value="classic">Midnight Blue & Gold</option>
+          <option value="red">Champagne Gold</option>
+          <option value="evergreen">Royal Blue</option>
+          <option value="gold">Golden Sparkle</option>
+          <option value="candy">Silver Celebration</option>
+          <option value="winter">Midnight Fireworks</option>
+        </select>
+      </div>
+      <div><label for="filter">📸 Photo filter</label>
+        <select id="filter">
+          <option value="none">✨ Original</option>
+          <option value="warm">🥂 Champagne Glow</option>
+          <option value="vintage">📜 Vintage</option>
+          <option value="mono">🖤 Black & White</option>
+          <option value="bright">☀️ Bright</option>
+          <option value="soft">💗 Soft Glow</option>
+          <option value="cool">💙 Midnight Cool</option>
+        </select>
+      </div>
+      <div><label for="footerText">✍️ Custom footer text</label><input id="footerText" maxlength="70" placeholder="e.g. The Santos Family • Dec 24"></div>
+    </div>
+    <label for="logoUpload">Upload logo (transparent PNG recommended; replaces footer text)</label>
+    <input id="logoUpload" type="file" accept="image/png,image/jpeg">
+    <img id="logoPreview" class="logo-preview" alt="Uploaded logo preview">
+    <label for="driveFolder">Google Drive folder share link (for guest QR code)</label>
+    <input id="driveFolder" type="url" placeholder="Paste the shared Drive folder link">
+    <p class="small">For the QR code, set the Drive folder to Anyone with the link → Viewer if you want all guests to see the folder. Anyone with that link may then view all photos in it.</p>
+    <p class="filter-note">💡 Your selected filter is applied to all three photos in the final strip. You can change it and retake anytime.</p><button class="secondary" id="saveSettings" type="button">💾 Save settings on this device</button>
+  </div>
+  <p class="small">Use Chrome or Edge on a computer, or open this deployed web app on a smartphone. Allow camera access. On a phone, use the rear/front camera selector if your browser offers it. The three photos are captured automatically after the countdown.</p>
+</section>
+<aside class="panel">
+  <span class="tag">🎁 YOUR PHOTO STRIP</span><h2>Preview & save 💾</h2>
+  <div class="preview-layout">
+    <div class="strip-holder">
+      <div id="empty" class="small">Your completed photo strip will appear here.</div>
+      <canvas id="strip" width="600" height="1500" hidden></canvas>
+    </div>
+    <div class="qrbox" id="qrBox"><div class="small">Your Drive folder QR code will appear here when configured.</div></div>
+  </div>
+  <label for="guestName">Name or group (optional)</label>
+  <input id="guestName" maxlength="40" placeholder="e.g. The Santos Family">
+  <label for="eventName">Event name</label>
+  <input id="eventName" value="ST. JOSEPH THE WORKER WEARVILL NEW YEAR 2027">
+  <label for="eventDate">Event date</label>
+  <input id="eventDate" type="date" aria-label="Select event date">
+  <div class="controls"><button class="red" id="acceptSave" disabled>☁️ Accept & Save to Drive</button></div>
+  <div class="status" id="status" role="status"></div>
+  <p class="small">Your photos are uploaded only after you click <b>Accept & Save to Drive</b>. The Google Drive folder is created automatically on the first upload. 📱 Open the same folder in the Google Drive app to view your saved strips.</p>
+</aside>
+</main>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const video=$('video'), canvas=$('strip'), ctx=canvas.getContext('2d');
+let stream=null, shots=[], isReady=false, logoData=null, logoImage=null;
+const filterStyles={none:'none',warm:'sepia(12%) saturate(1.18) contrast(1.04)',vintage:'sepia(65%) contrast(.92) saturate(.78)',mono:'grayscale(1) contrast(1.08)',bright:'brightness(1.16) saturate(1.12)',soft:'brightness(1.08) saturate(1.08)',cool:'saturate(.9) hue-rotate(8deg) brightness(1.04)'};
+const themes={
+ classic:{bg:'#10234b',accent:'#f2c75c',title:'#fff4cf',body:'#fffaf0',pattern:'glitter'},
+ red:{bg:'#173d78',accent:'#f5d98a',title:'#fffaf1',body:'#f7faff',pattern:'stars'},
+ evergreen:{bg:'#172b50',accent:'#e5bd55',title:'#fffaf1',body:'#f5f7ff',pattern:'pine'},
+ gold:{bg:'#171d32',accent:'#f4c84e',title:'#ffe6a3',body:'#fff9ed',pattern:'glitter'},
+ candy:{bg:'#f8faff',accent:'#8da9d8',title:'#173d78',body:'#fff',pattern:'stars'},
+ winter:{bg:'#203d70',accent:'#e8efff',title:'#fff',body:'#f5fbff',pattern:'snow'}
+};
+function status(msg,error=false){$('status').textContent=msg;$('status').className=error?'status error':'status'}
+function loadSettings(){
+ try{const s=JSON.parse(localStorage.getItem('wearvillPhotoboothSettings')||'{}');
+ if(s.design)$('design').value=s.design;if(s.filter)$('filter').value=s.filter;if(s.footerText)$('footerText').value=s.footerText;
+ if(s.driveFolder)$('driveFolder').value=s.driveFolder;if(s.eventDate)$('eventDate').value=s.eventDate;
+ if(s.logoData){logoData=s.logoData;const im=new Image();im.onload=()=>{logoImage=im;$('logoPreview').src=logoData;$('logoPreview').style.display='block';if(isReady)drawStrip()};im.src=logoData;}
+ }catch(e){}
+}
+function saveSettings(){
+ const data={design:$('design').value,filter:$('filter').value,footerText:$('footerText').value,driveFolder:$('driveFolder').value,eventDate:$('eventDate').value,logoData};
+ try{localStorage.setItem('wearvillPhotoboothSettings',JSON.stringify(data));status('Settings saved on this computer.');updateQR();if(isReady)drawStrip()}
+ catch(e){status('Could not save settings. The logo image may be too large; try a smaller PNG.',true)}
+}
+$('settingsToggle').onclick=()=>$('settings').classList.toggle('open');
+$('saveSettings').onclick=saveSettings;
+$('design').onchange=()=>{if(isReady)drawStrip()};
+$('filter').onchange=()=>{if(isReady)drawStrip()};
+$('footerText').oninput=()=>{if(isReady)drawStrip()};
+$('logoUpload').onchange=e=>{
+ const f=e.target.files&&e.target.files[0];if(!f)return;
+ if(!/^image\/(png|jpeg)$/.test(f.type)){status('Please choose a PNG or JPG logo.',true);return}
+ const reader=new FileReader();reader.onload=()=>{logoData=reader.result;logoImage=new Image();logoImage.onload=()=>{$('logoPreview').src=logoData;$('logoPreview').style.display='block';if(isReady)drawStrip();saveSettings()};logoImage.src=logoData};reader.readAsDataURL(f)
+};
+function updateQR(){
+ const link=$('driveFolder').value.trim(),box=$('qrBox');
+ if(!link){box.innerHTML='<div class="small">Paste your Drive folder share link in ⚙ Settings to show a guest QR code.</div>';return}
+ try{const u=new URL(link);if(!['https:'].includes(u.protocol))throw Error('bad');}
+ catch(e){box.innerHTML='<div class="small">Enter a valid https:// Google Drive folder link.</div>';return}
+ const img=document.createElement('img');img.alt='QR code for event photo folder';
+ img.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(link);
+ img.onerror=()=>{box.innerHTML='<div class="small">QR code could not load. Check the booth Wi-Fi connection.</div>'};
+ box.replaceChildren(img);const cap=document.createElement('div');cap.className='small';cap.textContent='Scan to see all the party photos';box.appendChild(cap)
+}
+$('driveFolder').addEventListener('change',()=>{updateQR();saveSettings()});
+function wait(ms){return new Promise(r=>setTimeout(r,ms))}
+async function countDown(){
+ $('countdown').style.display='grid';
+ for(let n=3;n>0;n--){$('countdown').textContent=n;await wait(900)}
+ $('countdown').textContent='SMILE!';await wait(350);$('countdown').style.display='none'
+}
+function snap(){
+ const w=video.videoWidth||1280,h=video.videoHeight||720,c=document.createElement('canvas');c.width=w;c.height=h;
+ const x=c.getContext('2d');x.translate(w,0);x.scale(-1,1);x.drawImage(video,0,0,w,h);return c
+}
+function cover(src,x,y,w,h){
+ const scale=Math.max(w/src.width,h/src.height),cw=w/scale,ch=h/scale;
+ ctx.drawImage(src,(src.width-cw)/2,(src.height-ch)/2,cw,ch,x,y,w,h)
+}
+function decorate(theme){
+ const W=600;ctx.fillStyle=theme.bg;ctx.fillRect(0,0,W,180);
+ if(theme.pattern==='candy'){
+   for(let x=-100;x<700;x+=90){ctx.save();ctx.translate(x,0);ctx.rotate(.42);ctx.fillStyle='#c62832';ctx.fillRect(0,0,32,180);ctx.restore()}
+   ctx.fillStyle='#fff';ctx.fillRect(35,30,530,120);
+ } else {
+   ctx.fillStyle=theme.accent;
+   if(theme.pattern==='glitter'){for(let i=0;i<85;i++){const x=(i*83)%600,y=(i*47)%175;ctx.globalAlpha=.25+(i%5)*.12;ctx.beginPath();ctx.arc(x,y,(i%3)+1,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1}
+   if(theme.pattern==='stars'){for(let i=0;i<35;i++){const x=(i*71)%600,y=(i*43)%175;ctx.font='18px Georgia';ctx.fillText('✦',x,y+20)}}
+   if(theme.pattern==='ornaments'){for(let i=0;i<7;i++){const x=45+i*85;ctx.strokeStyle=theme.accent;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,25);ctx.stroke();ctx.beginPath();ctx.arc(x,37,10,0,Math.PI*2);ctx.fill()}}
+   if(theme.pattern==='pine'){for(let i=0;i<7;i++){ctx.font='22px Georgia';ctx.fillText('✦',25+i*88,40+(i%2)*18)}}
+   if(theme.pattern==='snow'){for(let i=0;i<28;i++){ctx.font='15px Arial';ctx.fillText('❄',(i*67)%590,(i*39)%170+10)}}
+ }
+ ctx.textAlign='center';ctx.fillStyle=theme.title;ctx.font='bold 22px Arial';ctx.fillText('ST. JOSEPH THE WORKER',300,48);
+ ctx.font='bold 27px Georgia';ctx.fillText('WEARVILL NEW YEAR 2027',300,91);
+ ctx.font='15px Arial';ctx.fillText('🎄 HAPPY NEW YEAR 2027 🎄',300,137);
+}
+function drawStrip(){
+ const W=600,H=1500,margin=30,gap=17,photoH=365,theme=themes[$('design').value]||themes.classic;
+ canvas.width=W;canvas.height=H;ctx.fillStyle=theme.body;ctx.fillRect(0,0,W,H);decorate(theme);
+ shots.forEach((s,i)=>{const y=200+i*(photoH+gap);ctx.fillStyle=theme.accent;ctx.fillRect(margin-7,y-7,W-2*margin+14,photoH+14);cover(s,margin,y,W-2*margin,photoH)});
+ ctx.fillStyle=theme.bg;ctx.fillRect(0,1360,W,140);
+ if(logoImage){const maxW=260,maxH=95,scale=Math.min(maxW/logoImage.width,maxH/logoImage.height,1),w=logoImage.width*scale,h=logoImage.height*scale;ctx.drawImage(logoImage,(W-w)/2,1378,w,h)}
+ else{const chosenDate=$('eventDate').value;const footer=$('footerText').value.trim()||(chosenDate?new Date(chosenDate+'T12:00:00').toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}):new Date().toLocaleDateString());ctx.fillStyle=theme.title;ctx.textAlign='center';ctx.font='bold 21px Georgia';ctx.fillText(footer,300,1425,550);ctx.font='14px Arial';ctx.fillText('✨ ST JOSEPH THE WORKER • WEARVILL NEW YEAR 2027 ✨',300,1465,560)}
+ canvas.hidden=false;$('empty').hidden=true;updateQR()
+}
+async function takePhotos(){
+ if(!stream)return;shots=[];isReady=false;$('acceptSave').disabled=true;$('retake').disabled=true;$('takePhotos').disabled=true;
+ status('Get ready! Three photos are coming up.');
+ try{for(let i=0;i<3;i++){await countDown();shots.push(snap());status(`Captured ${i+1} of 3 photos.`);await wait(500)}
+ isReady=true;drawStrip();$('acceptSave').disabled=false;$('retake').disabled=false;status('Photo strip ready. Accept it to upload, or retake.')}
+ catch(e){status('Could not capture photos: '+e.message,true)}
+ finally{$('takePhotos').disabled=false}
+}
+$('startCamera').onclick=async()=>{
+ try{if(!navigator.mediaDevices?.getUserMedia)throw Error('Camera access requires HTTPS or the Google Apps Script web app URL.');
+ stream=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:1280},height:{ideal:720},facingMode:'user'},audio:false});
+ video.srcObject=stream;video.style.display='block';$('placeholder').style.display='none';$('takePhotos').disabled=false;status('Camera connected. You are ready!')}
+ catch(e){status('Camera could not start. Check webcam connection, browser permission, and use the deployed HTTPS web app. '+e.message,true)}
+};
+$('takePhotos').onclick=takePhotos;$('retake').onclick=takePhotos;
+$('guestName').addEventListener('input',()=>{if(isReady)drawStrip()});$('eventDate').addEventListener('change',()=>{saveSettings();if(isReady)drawStrip()});
+$('acceptSave').onclick=()=>{
+ if(!isReady)return;
+ if(typeof google==='undefined'||!google.script?.run){status('Google Drive upload is available only when this page is deployed as a Google Apps Script web app.',true);return}
+ $('acceptSave').disabled=true;$('retake').disabled=true;status('Uploading accepted photo strip to Google Drive...');
+ const guest=$('guestName').value.trim().replace(/[^a-z0-9-_ ]/gi,'').trim().replace(/\s+/g,'-')||'Guest';
+ const stamp=new Date().toISOString().replace(/[:.]/g,'-');
+ google.script.run.withSuccessHandler(r=>{
+   status('Saved to Google Drive: '+r.fileName+' | '+r.fileUrl);
+   if(r.folderUrl&&!$('driveFolder').value.trim()){$('driveFolder').value=r.folderUrl;saveSettings()}
+   $('acceptSave').disabled=false;$('retake').disabled=false;
+ }).withFailureHandler(e=>{status('Upload failed: '+(e.message||e)+' Please retry.',true);$('acceptSave').disabled=false;$('retake').disabled=false})
+ .savePhotoStrip(canvas.toDataURL('image/png'),'New-Year-2027-'+guest+'-'+stamp+'.png',$('eventName').value)
+};
+loadSettings();updateQR();
+})();
+</script>
+</body></html>
